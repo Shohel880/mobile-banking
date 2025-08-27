@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(250, 250, 250);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    margin: 25px;
+}
+
+.header-img {
+    cursor: pointer;
+}
+
+.balanace {
+    font-size: 45px;
+    font-weight: 800;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.available {
+    font-size: 18px;
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+}
+
+#icon {
+    rotate: -90deg;
+    background: none;
+}
+
+.logout-button {
+    height: 40px;
+    width: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, #2dabf9 5%, #0688fa 100%);
+    background-color: #039efe;
+    border-radius: 12px;
+    border: 1px solid yellow;
+    gap: 10px;
+    margin-top: 15px;
+    cursor: pointer;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    text-shadow: 0px 1px 0px #263666;
+}
+
+.logout-button:hover {
+    background: linear-gradient(to bottom, #0688fa 5%, #2dabf9 100%);
+    background-color: #0688fa;
+}
+
+.logout-button:active {
+    position: relative;
+    top: 1px;
+}
+
+
+.main-content {
+    max-width: 100vw;
+    min-height: 80vh;
+    justify-items: center;
+    margin-top: 4%;
+    border-top: 1px solid rgb(201, 193, 193);
+    background-color: rgb(250, 250, 250);
+    margin-bottom: 10px;
+}
+
+.section-1 {
+    width: 60%;
+    margin-top: 4%;
+}
+
+.welcome-payoo {
+    font-size: 30px;
+    font-weight: 800;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    color: rgb(134, 130, 130);
+    margin: 15px 0px 15px 0px;
+}
+
+.payoo-p {
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+    margin: 20px 0 15px 15px;
+    color: rgb(52, 52, 52);
+}
+
+.cards-1,
+.cards-2 {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0px 20px 15px;
+}
+
+.card-1,
+.card-2,
+.card-3,
+.card-4,
+.card-5,
+.card-6 {
+    height: 100px;
+    width: 220px;
+    border: 1px solid black;
+    border-radius: 15px;
+    justify-items: center;
+    align-content: center;
+    background-color: white;
+    margin: 5px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+h2 {
+    margin-top: 12px;
+    background: none;
+}
+
+.section-2 {
+    width: 62%;
+    height: 100vh;
+    padding: 15px;
+    border: 1px solid #cecece;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+
+.section-3 {
+    width: 62%;
+    height: 88vh;
+    padding: 15px;
+    border: 1px solid #cecece;
+    margin-bottom: 50px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+#selected {
+    display: block;
+    width: 96%;
+    height: 60px;
+    border-radius: 10px;
+    border: 1px solid black;
+    padding-left: 20px;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+    background-color: white;
+    cursor: pointer;
+}
+
+.select-bank {
+    font-size: 15px;
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+    margin: 10px 0 20px 15px;
+    margin-left: 25px;
+
+}
+
+.fieldset {
+    height: 100%;
+    margin: auto;
+}
+
+.fieldset-number,
+.add-money-pin {
+    display: block;
+    width: 96%;
+    height: 50px;
+    border-radius: 10px;
+    border: 1px solid black;
+    padding-left: 20px;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+    font-size: 15px;
+    background-color: white;
+}
+
+.add-money-pin {
+    margin-bottom: 30px;
+}
+
+.payoo-p2 {
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+    margin: 15px 0 5px 15px;
+    color: rgb(52, 52, 52);
+}
+
+.payoo-p3 {
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+    margin: 15px 0 5px 15px;
+    color: rgb(52, 52, 52);
+}
+
+
+.addmoney-button-2 {
+    height: 50px;
+    width: 96%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, #2dabf9 5%, #0688fa 100%);
+    background-color: #039efe;
+    border-radius: 12px;
+    border: 1px solid black;
+    gap: 10px;
+    cursor: pointer;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    text-shadow: 0px 1px 0px #263666;
+    top: 20px;
+    margin: auto;
+}
+
+.addmoney-button-2:hover {
+    background: linear-gradient(to bottom, #0688fa 5%, #2dabf9 100%);
+    background-color: #0688fa;
+}
+
+.addmoney-button-2:active {
+    position: relative;
+    top: 1px;
+}

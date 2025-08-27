@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Service</title>
+    <link rel="short icon" href="Group.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://kit.fontawesome.com/02e897e433.js" crossorigin="Sans Serif"></script>
+</head>
+
+<body>
+    <header>
+        <nav class="header-nav">
+            <div class="header">
+                <div><img class="header-img" src="Group.png" alt=""></div>
+                <div class="balance">
+                    <h3 class="balanace">$ <span id="main-balance">590.11</span></h3>
+                    <p class="available">Available Balance</p>
+                </div>
+                <div class="logout-button"></button class="button"><i id="icon"
+                        class="fa-solid fa-arrow-right-from-bracket"></i> Log Out</button></div>
+            </div>
+        </nav>
+    </header>
+    <main class="main-content">
+        <section class="section-1">
+            <h1 class="welcome-payoo">Welcom to Payoo!</h1>
+            <p class="payoo-p">Enjoy easy and convenient financial services with us. <br>and Cashout charge is low.</p>
+            <div>
+                <div class="cards-1" class="flex justify-center">
+                    <div class="card-1" id="add-money">
+                        <img src="wallet1.png" alt="">
+                        <h2>Add Money</h2>
+                    </div>
+                    <div class="card-2" id="cash-out">
+                        <img src="send1.png " alt="">
+                        <h2>Cash Out</h2>
+                    </div>
+                    <div class="card-3" id="transfer">
+                        <img src="money1.png " alt="">
+                        <h2>Transfer</h2>
+                    </div>
+                </div>
+                <div class="cards-2">
+                    <div class="card-4">
+                        <img src="bonus1.png" alt="">
+                        <h2>Get Bonus</h2>
+                    </div>
+                    <div class="card-5">
+                        <img src="purse1.png " alt="">
+                        <h2> Pay Bill</h2>
+                    </div>
+                    <div class="card-6">
+                        <img src="transaction1.png " alt="">
+                        <h2>Transactions</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <section class="max-width-100vw min-height-100vh justify-items-center">
+        <section class="section-2" id="add-money-section">
+            <h1 class="welcome-payoo">Add Money</h1>
+            <div>
+                <div>
+                    <h1 class="payoo-p2">Select Bank</h1>
+                    <select id="selected" class="select">
+                        <option class="payoo-p2" disabled selected>Select a Bank</option>
+                        <option class="select-value" value="Bkash">Bkash</option>
+                        <option class="select-value" value="Rocket">Rocket</option>
+                        <option class="select-value" value="Nagad">Nagad</option>
+                        <option class="select-value" value="DBBL">DBBL</option>
+                    </select>
+                </div>
+                <fieldset id="fieldset" class="fieldset">
+                    <label class="payoo-p2">Account Number</label>
+                    <input class="fieldset-number" id="add-money-number" type="number" placeholder="Enter Your Account" />
+                    <label for="amount" class="payoo-p2">Enter Amount</label>
+                    <input class="fieldset-number" id="add-money-amount" type="number" placeholder="Enter Amount" />
+                    <label class="payoo-p2">PIN</label>
+                    <input class="add-money-pin" id="add-money-pin" type="password" placeholder="Enter  PIN to Confirm" />
+                    <button class="addmoney-button-2" id="add-money-button">Add Money</button>
+                </fieldset>
+            </div>
+        </section>
+    </section>
+    <section class="max-width-100vw min-height-100vh justify-items-center">
+        <section class="section-3" id="cash-out-section">
+            <h1 class="welcome-payoo">Cash Out</h1>
+            <div>
+                <fieldset id="fieldset" class="fieldset">
+                    <label class="payoo-p3">Agent Number</label>
+                    <input class="fieldset-number"  id="cash-out-number" type="number" placeholder="Enter Agent No :" />
+                    <label class="payoo-p3">Enter Amount</label>
+                    <input class="fieldset-number" id="cash-out-amount" type="number" placeholder="Enter Amount" />
+                    <label class="payoo-p3">PIN</label>
+                    <input class="add-money-pin" id="cash-out-pin" type="password" placeholder="Enter  PIN to Confirm" />
+                    <button class="addmoney-button-2" id="cash-out-button">Cash Out</button>
+                </fieldset>
+            </div>
+        </section>
+    </section>
+    <section class="max-width-100vw min-height-100vh justify-items-center">
+        <section class="section-3" id="transfer-section">
+            <h1 class="welcome-payoo">Money Transfer</h1>
+            <div>
+                <fieldset id="fieldset" class="fieldset">
+                    <label class="payoo-p3">Account Number</label>
+                    <input class="fieldset-number" id="transfer-number" type="number" placeholder="Transfer Account No :" />
+                    <label class="payoo-p3">Enter Amount</label>
+                    <input class="fieldset-number" id="transfer-amount" type="number" placeholder="Enter Amount" />
+                    <label class="payoo-p3">PIN</label>
+                    <input class="add-money-pin" id="transfer-pin" type="password" placeholder="Enter  PIN to Confirm" />
+                    <button class="addmoney-button-2" id="transfer-button">Transfer</button>
+                </fieldset>
+            </div>
+        </section>
+    </section>
+    <script src="test1.js"></script>
+</body>
+
+</html>
